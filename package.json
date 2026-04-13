@@ -1,0 +1,18 @@
+{
+  "name": "webhookdev",
+  "version": "0.1.0",
+  "description": "Debug webhooks locally with a live dashboard",
+  "main": "cli.js",
+  "type": "module",
+  "bin": {
+    "webhookdev": "./cli.js"
+  },
+  "scripts": {
+    "start": "node cli.js"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "express": "^4.18.2",
+    "ws": "^8.14.2"
+  }
+}
